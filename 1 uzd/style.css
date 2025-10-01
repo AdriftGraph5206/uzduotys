@@ -1,0 +1,19 @@
+img{
+    width: 100%;
+    flex: 2;
+}
+
+.card{
+    display: flex;
+    width: 40%;
+    border: 1px solid black;
+    flex-direction: column;
+}
+
+.content{
+    flex: 1
+}
+
+body{
+    font-size: auto;
+}

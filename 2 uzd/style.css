@@ -1,0 +1,12 @@
+.body{
+    margin: 0;
+}
+
+.button{
+    position: absolute;
+    left: 40%;
+    top: 50%;
+    background-color: brown;
+    width: 50%;
+    height: 20%;
+}
